@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "instagram-videos": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "resources/mcps/instagram-videos/src/index.js"
+      ],
+      "env": {}
+    }
+  }
+}
