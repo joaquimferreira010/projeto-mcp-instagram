@@ -1,2 +1,2 @@
 # projeto-mcp-instagram
-Coleção de MCPs em Node.js para análise de perfis públicos do Instagram: lista de vídeos, métricas e geração de CSV.
+Estudo prático de desenvolvimento de MCPs (Model Context Protocol) utilizando Node.js. O projeto constrói servidores MCP que acessam a API pública do Instagram — sem exigir autenticação — para coletar e persistir dados de vídeos de perfis públicos (visualizações, curtidas, comentários e legendas) em arquivos CSV, com suporte a atualizações incrementais e tratamento resiliente de erros de acesso.
